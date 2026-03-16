@@ -22,24 +22,21 @@ public class Solution {
 
         List<Double> targetList = new ArrayList<>();
 
-        for(int i = 0; i<5; i++){
+        for(int i = 0; i>=0; i++){
             System.out.print("Mázsa: ");
             String target = scan.nextLine();
             if (target.isEmpty()){
-                System.out.println("Kérlek számot adj meg!");
+                printTargets(targetList);
                 break;
             }
             double doubleTarget = Double.parseDouble(target);
             if (doubleTarget > 0){
             
                 targetList.add(doubleTarget);
-            }else {
-                System.out.println("Vége");
-                break;
             }
         }
 
-        printTargets(targetList);
+        
 
         scan.close();
 

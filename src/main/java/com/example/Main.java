@@ -12,7 +12,7 @@ package com.example;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Dóra Boglárka\nSz_I-N\n2026.03.16\nA program 0 végjelig kéri be a számokat");
+        System.out.println("Dóra Boglárka\nSz_I-N\n2026.03.16\nA program üres mezőt vár a végén");
         new Solution().task01();
     }
 }
